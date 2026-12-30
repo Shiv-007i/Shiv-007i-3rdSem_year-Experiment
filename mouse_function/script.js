@@ -6,7 +6,8 @@ box.addEventListener("click" , textContent)
 function textContent(e){
     let input = prompt("input text you want to change")
 
-    text.innerHTML = input;
+    if(input === null) return;
+    text.textContent = input;
 
     moveContext(e);
 }

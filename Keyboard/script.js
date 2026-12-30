@@ -1,4 +1,5 @@
     const keyd = document.getElementById("keyd")
+    const keyU = document.getElementById("keyU")
 
     keyd.addEventListener("keydown" , (e)=>{
         if(e.key === "ArrowDown"){

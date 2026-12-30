@@ -46,7 +46,7 @@
         
 
     <script>
-        let score = localStorage.getItem("score");
+        let score = localStorage.getItem("score") || 0;
 
         document.getElementById("score").innerHTML = score + "/5";
     </script>
