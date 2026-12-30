@@ -11,11 +11,11 @@ myEmitter.on('exit' , ()=>{
     console.log("Applitation Closed.");
 });
 
-myEmitter.emit('greet', '2nd year');
+myEmitter.emit('greet', 'Shivendra');
 myEmitter.emit('exit')
 
 myEmitter.on('exit' , ()=>{
     console.log("Applicaton Closed");
 })
-myEmitter.emit('greet' , '2nd year');
+myEmitter.emit('greet' , 'Shivendra');
 myEmitter.emit('exit');

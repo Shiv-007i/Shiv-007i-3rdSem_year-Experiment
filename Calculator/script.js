@@ -8,7 +8,7 @@ click.addEventListener('click',(e)=>{
         alert(Number(first.value) + Number(second.value))
     }
     else if(symbol.value === "-"){
-        alert(Number(first.value) + Number(second.value))
+        alert(Number(first.value) - Number(second.value))
     }
     else if(symbol.value === "*"){
         alert(Number(first.value) * Number(second.value))

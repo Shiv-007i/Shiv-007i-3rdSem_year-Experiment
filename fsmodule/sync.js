@@ -4,7 +4,7 @@ const fs = require('fs');
 //create (write) a file
 fs.writeFileSync('SecAstudent.txt','Hello there ! This is experiment no. 2 of FSD-1 workshop','utf-8');
 console.log('File is written / created successfully');
-fs.writeFileSync('Apurva.txt','Hello','utf-8')
+fs.writeFileSync('Shivendra.txt','Hello','utf-8')
 
 //read a file
 const data = fs.readFileSync('SecAstudent.txt','utf-8');
@@ -15,7 +15,7 @@ fs.appendFileSync('SecAstudent.txt','\n This is a new line','utf-8');
 console.log('File is updated successfully');
 
 //delete a file
-fs.unlinkSync('Apurva.txt');
+fs.unlinkSync('Shivendra.txt');
 console.log('File is deleted successfully');
 
 //CRUD operation on folders
@@ -27,6 +27,7 @@ console.log('New Folder is created successfully');
 
 //delete a folder
 fs.rmdirSync('Sample Folder/Second Folder');
+fs.rmdirSync('Sample Folder');
 console.log('Folder is deleted successfully');
 
 //checking existence of a file
